@@ -9,8 +9,15 @@
  * @example maximum([3, 7, 2, 9, 1]) → 9
  */
 export const maximum = (tableau) => {
-  // à compléter
+let maximum = tableau[0];
+tableau.forEach((valeur) => {
+  if (valeur > maximum) {
+   maximum = valeur;
+    }
+  })
+  return maximum;
 }
+
 
 /**
  * Retourne la plus petite valeur d'un tableau de nombres. Sans Math.min().
@@ -19,8 +26,15 @@ export const maximum = (tableau) => {
  * @example minimum([3, 7, 2, 9, 1]) → 1
  */
 export const minimum = (tableau) => {
-  // à compléter
+ let minimum = tableau[0];
+tableau.forEach((valeur) => {
+  if (valeur > minimum) {
+   minimum = valeur;
+    }
+  })
+  return minimum;
 }
+
 
 /**
  * Retourne la moyenne des valeurs. Retourne null si le tableau est vide.
