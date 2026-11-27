@@ -5,15 +5,21 @@ import { fullName, filtrerParAge, trierParNom, grouperParVille, statistiques, pr
 // Plus d'indications sur les cas — choisis toi-même ce qui est pertinent à tester.
 
 describe("fullName", () => {
-  it.todo("à compléter")
+  it("recevoir le nom et prenom et retourner le nom complet", () => {
+  expect(fullName({ prenom: "Ada", nom: "Lovelace" })).toEqual("Ada Lovelace")
+})
 })
 
 describe("filtrerParAge", () => {
-  it.todo("à compléter")
+  it("filtrer age, retire ceux qui n'ont pas le bon age", ()=>{
+    expect(filtrerParAge([{ nom: "Ada", age: 28 }, { nom: "Alan", age: 17 }], 18)).toEqual([{ nom: "Ada", age: 28 }])
+  })
 })
 
 describe("trierParNom", () => {
-  it.todo("à compléter")
+  it("trier par nom le tableau par ordre alphabétique",()=>{
+    expect(trierParNom([{ nom: "Turing" }, { nom: "Lovelace" }, { nom: "Hopper" }])).toEqual([{ nom: "Hopper" }, { nom: "Lovelace" }, { nom: "Turing" }])
+  })
 })
 
 // [FACULTATIF]
